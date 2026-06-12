@@ -206,7 +206,8 @@ mysql-data-cleaning/
 
 ## 🔗 Connect With Me
 
-
+- **GitHub:** [github.com/yourusername](https://github.com/saadmohd63-arch)
+- **LinkedIn:** [linkedin.com/in/yourusername](https://linkedin.com/in/mohammad-saad-aqeel-0a8b81116)
 
 -----
 
